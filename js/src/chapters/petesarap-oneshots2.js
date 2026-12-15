@@ -197,7 +197,7 @@ Pinilit ko na lang kalimutan si Terro kahit pa may sa pakiramdam ko na hinahanap
 Karma ko nga yata ‘to. Nagtagal din kasing may naka-sex ulit ako simula nang mawala si Terro sa buhay ko kasi hindi rin siya mawala sa isip ko.`,
     },
                           {
-        title: "Sir Palvi",
+        title: "Sir Palvi (bxb)",
         date: "December 15, 2026",
         status: "Completed",
         content: `"Cute mo naman pala, Sir Palvi, kapag nakangiti."
