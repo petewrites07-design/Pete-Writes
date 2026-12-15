@@ -197,9 +197,191 @@ Pinilit ko na lang kalimutan si Terro kahit pa may sa pakiramdam ko na hinahanap
 Karma ko nga yata ‘to. Nagtagal din kasing may naka-sex ulit ako simula nang mawala si Terro sa buhay ko kasi hindi rin siya mawala sa isip ko.`,
     },
                           {
-        title: "Palvi and Ethan",
+        title: "Sir Palvi",
         date: "December 15, 2026",
         status: "Completed",
-        content: ``
+        content: `"Cute mo naman pala, Sir Palvi, kapag nakangiti."
+
+Inirapan ko 'tong si Ethan nang sabihin niya 'yan sa akin pagtapos niyang ipasa sa akin iyong assigned papers niya.
+
+"Sungit naman po! Akala ko good mood 'yang thank you mo sa akin, Sir. Cute mo pa naman!" salita niya pang nagpapapansin.
+
+"Umalis ka na nga, Ethan! Back to work na. Bolero!"
+
+He's Ethan, our handsome employee staff na aaminin kong crush ko. And I am an officer staff dito sa isang kumpanya.
+
+"Hindi nga, totoo nga 'yon na cute ka po, Sir Palvi."
+
+"Wala akong pera para patulan ka, Ethan."
+
+Ngumisi lang 'to sa akin nang nakakaloko. Nakakainis, pero ewan ko at bakit pinipigilan kong ngumiti sa kanya.
+
+Ganito na kasi 'to eh. Papansin! Porket gwapo. Kaso tinitignan ko na lang ang boundaries namin sa work. Mas mataas pa rin ako sa kanya at ako ang nagbibigay ng trabaho sa kanya kasi iyon ang assigned work sa akin ni Boss namin.
+
+Saka isa pa ay bading ako tapos straight siya.
+
+"Hindi mo naman kailangang maglabas ng pera para sa akin, Sir... Ako na ang manglilibre sa hotel at magbabayad sa mga gastusin nating dalawa."
+
+Napairap na naman ako. Parang gago amp! Ayaw ko pa namang magpakuha.
+
+"Napakaharot mo, Ethan! Sige na at lumabas ka na. Gawin mo na 'yung bagong pinapatrabaho ko sa 'yo," pagtataboy ko sa kanya at tinuloy ko na iyong trabaho ko sa aking laptop.
+
+"Sige po, Sir Palvi cute!"
+
+Akmang babatuhin ko siya ng stapler nang patakbo siyang lumabas ng office ko na tumatawa pa. Ako naman ay napangiti nang patago nung mawala na si Ethan dito.
+
+Ganiyan talaga si Ethan. Ganiyan siya at ganiyan hanggang sa hindi na niya talaga ako tigilan. Kaya naman sa inis ko ay pinatulan ko na siya sa kanyang mga pang-aasar sa akin.
+
+"Gusto mo ba akong tirahin kaya lagi kang ganiyan sa akin?"
+
+Natameme si Ethan sa tanong ko na 'yan at mayamaya'y biglang ngimisi.
+
+"Puwede?"
+
+Simpleng tanong lang niya 'yan, pero ang lakas ng dating para sa akin. Para akong nang-init na ewan! Tagal ko na rin kasing walang dilig kaya siguro ganito ako.
+
+Inirapan ko siya at saka ko siya nilagpasan tapos lumabas ako ng office ko. Tumingin ako sa buong floor at mukhang busy naman ang mga tao rito magtrabaho kasi overtime din. At nang okay naman ay napagdesisyunan ko nang umakyat ng hagdan sa taas kung saan walang CCTV sa isang room doon.
+
+Mabuti at na-gets ako ni Ethan, kaya sumunod siya sa akin. Nandito kami ngayon sa meeting room na pinagme-meeting-an naming mga office staff. In-open ko 'yung ilaw dahil mas gusto ko ang lights on.
+
+"Lights on, huh," salita niya na alam kong may kaba.
+
+Kinakabahan din ako kaso wala naman kaming place at ilang araw ko na ring napag-isipan na puwede naman dito sa meeting room dahil walang CCTV.
+
+"Hindi na tayo mag-o-overtime, Ethan. Nag-out ka na?" bulong pa ngang tanong ko sa kanya na para bang may makakarinig sa amin kahit wala naman.
+
+"Oo, Sir. Ikaw po?"
+
+"Okay good, come here. Lapit ka sa akin."
+
+Naglakad siya palapit sa akin. "Are you sure, Sir? Papatol ka na sa pagpapapansin ko sa'yo? Sa wakas naman at ito na 'yon."
+
+"Shhh!" suway ko kay Ethan at saka ko tinakpan ang bibig niya.
+
+Nagkatitigan kami habang dikit na dikit sa isa't isa at saka na kami naghalikan na parang gutom na gutom sa isa't isa.
+
+"Tagal ko nang gustong gawin 'to sa'yo, pinipigilan ko lang," aniko sa gitna ng halikan at yakapan namin.
+
+"Bakit po, Sir Palvi?"
+
+"Pinipigilan ko lang dahil baka perahan mo lang ako kagaya ng mga naging lalaki ko."
+
+"Hindi ako gano'n, Sir," bulong niya with a husky voice.
+
+Nagkahalikan muli kami pagkasabi niya niyan at sandali ko ring tinanggal ang labi ko sa labi niya.
+
+"Chupain ko 'yan. Malaki ba?"
+
+"Malaki 'to, Sir."
+
+"Palvi na lang, Ethan."
+
+Ngumisi ako sa kanya saka ako lumuhod. Ako na rin ang naghuhad ng pantalon pati boxers niya at kahit hindi pa gaano katigas ang pagkalalaki niya kaya hindi ko pa makita kung gaano kalaki ay sinubo ko na rin ito.
+
+"Ugh, fuck!"
+
+Sinubo ko ito, binasa at dinilaan.
+
+Unti-unti itong tumigas at lumaki, so now I can see that he's a grower.
+
+"Ugh! Gago!"
+
+Hinawakan niya ang ulo ko saka niya kinantot ang bunganga ko. Saglit lang 'yon at hinayaan niyang ako ang gumalaw muli. Tumulo tuloy ang napakaraming laway ko at hinayaan ko lang, sinubo ko lang ito nang sinubo na napapapikit pa kasi ang sarap isubo.
+
+Hinubad ko na ang mga suot ko maging ng kanya kaya hindi ko na aalahanin pa ang basa gawa ng mga laway ko sa titi niyang malaki.
+
+"Ugh! Ang sarap, Sir! Ay Palvi pala! Ugh!"
+
+Bigla akong nabaliw sa titi niya! Hindi ko na alam kung ilang subo ba ang ginawa ko bago ko ito sukuan at saka ako tumayo para magpakantot na sa kanya.
+
+Gusto ko nang mapasukan niya ako at ma-feel ko siya sa loob ko.
+
+"Naglinis ka pala, Palvi? Handa ka na yata, may condom at lube ka pang dala," hindi makapaniwalang tanong niya nang sabihin kong magpapakantot ako sa kanya.
+
+"Ilang beses kong pinag-isipang patulan mga panghaharot mo sa akin. Ngayon heto na at sige na, magkantutan na tayo."
+
+"Magkakantutan tayo, Sir Palvi?" bulong niya habang nakatitig sa mga mata ko.
+
+"Oo, Ethan. Magkakantutan tayo. Ipapasok mo 'yang titi mo sa butas ko. Ayan ang utos ko sa'yo ngayon."
+
+"Pinakamagandang utos mo sa akin, Palvi. Oo pala't Palvi na pala itatawag ko."
+
+Nagkatawanan pa kami bago niya inihanda ang titi niya na papasok sa butas ko. Fuck, ang hapdi! Subalit titiisin ko.
+
+"Okay ka pa ba? Tanggalin ko ba?" bulong niya sa tainga ko.
+
+Nakapatong ang nakataas kong paa sa mesa habang nasa likuran ko siya't yakap-yakap ako. Sobrang sarap ng skin touch namin. Ugh!
+
+"'Wag, please—Ugh!" ungol ko nang bigla niyang ipasok sa loob ko ang burat niya!
+
+Malandi akong sumandal sa kanya at lumingon na parang umiiyak. Kinausap niya ako sa mata na kaya ko raw iyon, tumango-tango naman ako habang umuungol.
+
+"Wait lang, Ethan, please."
+
+"We-wait ko butas mo na i-welcome ako, Palvi."
+
+"Iwe-wait mo po?" umuungol kong tanong.
+
+"Yes, baby. Hihintayin ko."
+
+Hinintay nga niya iyon ma-fit hanggang sa nung okay na ay siyang binayo na niya ako nang mabilis dahil okay na okay na raw ang titi niya sa butas kong napakasikip daw at i-w-in-elcome na siya.
+
+"Ugh! Tagal na kitang pantasya, baby. Ang cute cute mo kasi."
+
+Magkaharap na kami ngayon, magkayakap at nagkakatitigan sa isa't isa. Nakasabit ang isang paa ko sa biceps niya.
+
+"Ugh! Sobrang sarap!"
+
+Niromansa niya pa ako sa leeg at utong ko habang kinakantot niya ako nang mabilis. Sobrang sarap at nakakabaliw kaya ungol lang ako nang ungol.
+
+"Lalabasan na 'ko. Bubuntisin na kita."
+
+"Bubuntisin mo ako, Ethan?"
+
+"Bubuntisin kita, Palvi kasi kinakantot kita!" aniya sabay bilis ng pagkantot sa akin.
+
+"Ugh! Oh my god, Ethan! Para akong babae kasi kinakantot mo 'ko!" umuungol kong sabi na nagdedeliryo na.
+
+"Hindi na ako magre-resign dito, Palvi. Palagi kitang kakantutin araw-araw!"
+
+"Araw-araw po?" umuungol kong tanong, nagdedeliryo pa rin dahil sa dirty talk naming dalawa sa isa't isa.
+
+"Oo, Sir Palvi. Lagi't lagi. Ipapasok ko ito sa loob mo."
+
+"Ang alin? Titi mo po?"
+
+"Oo, titi ko, Palvi. Kakantutin kita! Papasukan ko lagi butas mo! Ah! Lalabasan na ako!"
+
+"Iputok mo, please. Iputok mo!"
+
+Mayamaya'y inilabas na niya ang kanyang napakasarap na burat sa loob ko kung kaya't saka ako lumuhod sa harapan niya para abangan ang ipapainom niya sa akin na matagal ko nang gusto tikman din.
+
+Pantasya ko si Ethan, matagal na lalo pa't alam kong may anak din siya sa ex niya. Legit nga na masarap kumantot ang may anak na.
+
+Ito na't nilabasan na siya sa mukha ko. Pinutok niya lahat sa mukha ko, grabe! Ang dami at ang init!
+
+"Liligawan na lang kita, Palvi kapag nakantot kita ng 100 na beses."
+
+Pang-aasar na naman niya sa akin 'yan habang magkatabi kaming kumakain sa isang convenience store.
+
+Marahan ko siyang hinampas. "Ingay mo naman! May makarinig eh!"
+
+"Ano naman, ayaw mo ba? Hindi ba ako crush?"
+
+"Sa ngayon, libog lang, pero ewan ko kung magugustuhan ba kita. Gusto muna kitang kilalanin, Ethan."
+
+"Sige hihintayin ko lalo pa't w-in-elcome naman ako ng butas mo, Sir."
+
+Natawa ako. "Edi kantutan ulit!"
+
+"Libog ka na naman, Sir!"
+
+"Ikaw kasi eh!"
+
+"Sige linis ka na lang ulit pagtapos kumain, kantutin ulit kita," nakangising sabi niya kaya kinilig tuloy ang butas ko.
+
+Edi ayon, heto na lang kami ni Ethan. Nagpatuloy na lang ulit kami na ganiyan para kahit papaano'y maging masaya ako pati magka-dilig ako lagi at hindi puro work lang.
+
+Kahit na ang ending ay hindi naman naging kami sa huli after many years dahil may nakilala si Ethan na ibang babae, hinding-hindi ko naman siya nakakalimutan pa rin dahil siya 'yung lalaking nagmahal naman din sa akin kahit papaano.`,
     },
 );
