@@ -384,4 +384,375 @@ Edi ayon, heto na lang kami ni Ethan. Nagpatuloy na lang ulit kami na ganiyan pa
 
 Kahit na ang ending ay hindi naman naging kami sa huli after many years dahil may nakilala si Ethan na ibang babae, hinding-hindi ko naman siya nakakalimutan pa rin dahil siya 'yung lalaking nagmahal naman din sa akin kahit papaano.`,
     },
+                          {
+        title: "My Ex BFF's Brother (bxb)",
+        date: "December 20, 2026",
+        status: "Completed",
+        content: `Habang mag-isa ako sa bahay na nagpapahinga mula sa aking work from home ay tumunog ang cellphone ko.
+
+Pagkakuha ko ng phone ko ay si Kuya Fardo pala itong nag-message sa akin kaya n-in-reply-an siya.
+
+Fardo Ramos:
+
+hey, Axel
+
+Axelrod Kavelo:
+
+yes po, Kuya Fardo?
+
+Fardo:
+
+hindi na talaga kayo
+magbabati ni Abby?
+
+Napabuntong-hininga naman ako sa chat na 'yan ni Kuya Fardo. Si Abby, 'yung ex-bestfriend ko. Hindi na kami naging magkaibigan kasi nakakapagod na siya maging kaibigan at iba pang dahilan. Two weeks na rin kami hindi nag-uusap no'n dahil b-in-lock niya 'ko.
+
+Fardo:
+
+Axel?
+
+hey
+
+Axelrod:
+
+sorry kuya, di ko na kaya pang talaga makipagkaibigan sa kanya eh
+sorry. hehehehe
+
+Fardo:
+
+pwede ba 'ko pumunta d'yan? kwento mo sa'kin
+
+Axelrod:
+
+ay 'wag na, sa amin na lang iyon ni Abby at di bale na
+
+Fardo:
+
+gusto ko lang malaman
+please?
+
+comfort na rin kita
+
+Comfort? Paano ba? Char. Nag-reply na lang ako tuloy na pumapayag na akong pumunta siya sa bahay kahit ganiyan iniisip ko.
+
+Axelrod:
+
+sige kuya, ikaw bahala
+
+wala naman ako kasama dito sa bahay kaya pwede ka pumunta kahit kelan
+
+Fardo:
+
+ok axel
+
+Ewan ko kay Kuya Fardo kung bakit ganiyan siya at tila kinukulit ako. Naalala ko no'n nung nagpupunta ako kina Abby na ex bestfriend ko nga eh palagi rin ako binabati niyan ni Kuya Fardo tapos nililibre din ako. Hindi ko rin made-deny na nagka-crush din ako sa kanya dati kasi pogi siya tapos maganda katawan...
+
+Well, dati ko lang naman siyang crush at hindi na ngayon.
+
+Ayon nga at nagpunta si Kuya Fardo sa bahay. Pagkabukas ko ng pintuan nung kumatok siya no'n ay nakita kong naka-shorts at blue sando siya pati naka-tsinelas tapos nakangiti sa akin. Napalunok ako at ngumiti lang sa kanya.
+
+"Pwedeng pumasok?" nakangiti niyang tanong.
+
+"Sige lang, Kuya Fardo. Pumunta ka na eh. Tara."
+
+"Thanks, Ax!"
+
+Nung tuluyan na siyang makapasok sa loob ng bahay ko ay binigyan ko siya ng tubig tapos magkaharap kami ngayon dito sa long sofa.
+
+"Kumusta ka?"
+
+"Ayos naman. Ikaw ba, Kuya Fardo?"
+
+"Ewan ko kung okay ako. Pero napapunta ako rito dahil matagal na kasi kitang hindi nakikita pati sa bahay ay hindi ka na pala nagpupunta dahil nag-away pala kayo ni Abby. Bakit nga ba?"
+
+"Uhm..." Tumingin ako sa taas. "Alam ba niyang nagpunta ka rito, Kuya Fardo?"
+
+"Hindi, don't worry," simpleng sagot niya.
+
+"Ah okay. Bakit gusto mo pala malaman, Kuya Fardo? Hindi naman na importante 'yon."
+
+"Kasi gusto ko malaman. Kasi gusto ko pa rin na may koneksyon tayo."
+
+Hindi ko alam kung matatawa ako kay Kuya Fardo or ewan. 22 years old na 'yan eh, ako naman ay 19. Fourth year college na siya at ako ay first year naman.
+
+"Hindi naman kita tinatanggal sa buhay ko, Kuya Fardo. Nagkawalaan lang naman kami ni Abby dahil napagod akong maging kaibigan siya."
+
+"What's the reason?"
+
+Sandali akong hindi makapagsalita bago sumagot.
+
+"Puro siya aya ng gala tapos nagtatampo kapag hindi ako nakakasama kasi wala akong pera at hindi ako puwede kasi may work nga ako tapos ako lang ang bumubuhay sa sarili ko kaya wala akong time. Also, I'm not comfortable with her kaya hindi ko na rin gusto sumama sa kanya. Tapos hindi niya man lang ako inintindi at hindi siya naniwala sa akin nung ano. Alam mo naman bading ako 'diba, Kuya Fardo? So ayon, hindi siya naniwala sa akin na nilalandi ako ng boyfriend niya eh nilalandi niya naman talaga ako at ayaw niya maniwala. Then nagkaroon kami ng confrontation na masama loob ko sa kanya lahat-lahat tapos ayon."
+
+"Bakit daw ganoon si Harold sa 'yo?" tanong niya at tukoy niya sa boyfriend ni Abby.
+
+"Ewan... Cute daw ako gano'n tapos gusto niya magpasubo."
+
+"Gets ko naman pala," aniya na ikinakunot-noo ko.
+
+"Alin? Na dapat lang na hindi na kami magkaibigan ni Abby?"
+
+"Hindi. 'Yung nararamdaman sa 'yo ng boyfriend niya ang na-gets ko," nakangiting aniya tapos natatawa.
+
+"What do you mean, Kuya Fardo?"
+
+"Joke lang, uy!" aniya bigla saka natatawa pa rin.
+
+Hindi ko gets.
+
+"De, naiintindihan ko na talaga," salita niya bigla nung hindi ako nakasagot sa kanya. "Tama lang 'yon dahil alam kong mali ang kapatid ko. Hindi ka naman ba niya sinaktan? Humanda talaga sa akin 'yon."
+
+"Huwag mo na anuhin, Kuya Fardo. Hindi na bale sa akin 'yon."
+
+"Dapat pagalitan ko siya kasi dahil sa kanya ay nag-away kayo at dahil din doon ay hindi na kita nakikita pa."
+
+Napalunok ako nang tinignan ko si Kuya Fardo kasi nakatitig din siya sa mukha at mata ko nung sinasabi niya 'yan sa akin.
+
+"Nami-miss kita, Axelrod. Kaya kinukulit ko rin si Abby at ikaw kung nagbati na kayo."
+
+Napangiwi ako dahil diyan. "Huh?"
+
+"I miss you."
+
+Ewan ko kung bakit iba ang nararamdaman ko sa 'i miss you' niya na 'yan. Parang may epekto sa akin na dapat wala naman.
+
+Napatingin lang ako sa kawalan hanggang sa matama ang tingin ng mata ko sa isang hindi iniisahan.
+
+May nakaumbok sa gitna ng short ni Kuya Fardo kaya napalunok ako at palihim kong iniiwas ang tingin ko roon pero nagkukusa talaga ang sistema ko na tumingin doon.
+
+Napatingin ako kay Kuya Fardo at nakatingin lang din siya sa akin kaso bumaba ulit ang tingin ko nung nakita kong matigas pa rin 'yung ano ni Kuya Fardo tapos mas nakita ko kung gaano kalaki 'yon nung medyo ini-spread pa niya ang hita niya.
+
+Pinilit kong tignan si Kuya Fardo.
+
+"Ah... Kuya Fardo... Uhm, ano kasi. Hindi ko na talaga kayang maging kaibigan si Abby kasi... ayaw ko na talaga."
+
+Sabi ko sa kanya 'yan habang napapatingin sa kanya pati sa hard pa rin niyang ano sa short niya.
+
+"Okay, I understand," aniya saka pa siya lalo nag-spread kaya kitang-kita pa rin ang umbok no'n.
+
+"Ang tigas..."
+
+"Huh?" natatawa niyang tanong.
+
+Para akong nabuhusan ng malamig na tubig nang ma-realize ko ang sinabi ko kaya ganiyan si Kuya Fardo na nagtanong at nagtaka. Ang gago naman! Bakit ko nasabi 'yan?
+
+"Libog ako, Axel. Kung gusto mong isubo. Isubo mo na."
+
+Mas ikinawindang ko ang biglang sinabi niya at lalo pa siyang nag-spread kaya automatic na bumaba ang tingin ko sa umbok na umbok niyang ano.
+
+'Yung ano niya... 'Yung... Fuck! Hindi ko kaya sabihin na sobrang tigas ng titi niya at mukhang malaki tapos parang masarap isubo.
+
+Kabaklaan ko, umiiral!
+
+"Ayaw mo?" tanong niya bigla.
+
+Kaso bukod sa init na nararamdaman ko ngayon ay nagtaka akong tignan si Kuya Fardo.
+
+"Uh... Kumakantot ka, Kuya Fardo?"
+
+"S'yempre, Axel. Lalaki ako kaya kumakantot talaga ako."
+
+Napalunok ako sa sinabi niya kasi sobrang diretso kasi! Tapos ako, kulang na lang ay mautal na ako nung itanong ko sa kanya 'yon.
+
+"I mean... Ng lalaki din ba. Uh... ng bading."
+
+"Basta may butas, Axel, kinakantot ko. Gusto mo ba? Napansin kong tingin ka nang tingin dito sa ano ko eh."
+
+"Hindi ko maiwasan, Kuya Fardo. Sorry."
+
+Hindi ko na rin alam kung bakit ganito na ang pag-uusap namin ni Kuya Fardo at naiilang ako! Kaso hindi ko pa rin magawang hindi tignan ang nakaumbok sa shorts niya na gusto ko nang hawakan, pinipigilan ko lang.
+
+"Suck it if you want it. Napapachupa naman ako, Axel. Kaya sinasadya kong ipakita sa 'yo na bakat ito kasi sa totoo lang, noon pa ako nalilibugan sa 'yo kasi ang ganda mong bakla."
+
+Lalo akong nang-init sa mga sinabi niya kaya hindi na ako nahiyang tumitig sa nakaumbok niyang titi kaya lalo siyang bumuka na parang ipapaubaya niya 'yan sa akin.
+
+"Alam ko may nililigawan ka, Kuya Fardo. Paano 'yon?"
+
+Umiling siya. "Hindi ko na nililigawan 'yon. B-in-usted na niya ako, one month na. Kaya sige na, isubo mo na. Gusto mo pa ba ilabas ko titi ko para sunggaban mo?"
+
+Nalilibugan ako sa mga salita ni Kuya Fardo, fuck. Para na akong sinapian ng kung ano rin ngayon kasi sobrang init na ng nararamdaman ko.
+
+"Kahit may nililigawan ka, Kuya Fardo ay nalilibugan ka sa akin?"
+
+"Uh, oo, pero iniiwasan ko kasi mas gusto ko noon 'yung nililigawan ko."
+
+Damn! Ang hot ng sinasabi niya.
+
+"Hindi ka niya sinagot? Sayang at hindi niya alam na parang malaki titi mo, Kuya Fardo," dirty talk ko na sa kanya.
+
+"Malaki talaga 'to kaya isubo mo na tapos kakantutin kita."
+
+"Tayo ka na, Kuya Fardo para masubo ko."
+
+I have not eaten yet since last night kaya pwede akong magpakantot sa kanya nang diretso. Last week pa ang last sex ko mula sa kaklase ko at wala lang akong gana kumain hanggang ngayon kasi nalulungkot din ako.
+
+"Eat it," aniya nung magkaharap na kami ng titi niya kasi nakaluhod na rin ako.
+
+Ngayon ay sa wakas may makakain na ako.
+
+Napogian ako sa titi niya kaya talagang sinunggab ko ito, sinubo at nilamon pati itlog.
+
+Sobrang sarap at ang pink nito tapos ang puti.
+
+"Sarap ba, Axel?" tanong niya habang nalilibang ako sa pagsubo ng titi ni Kuya Fardo.
+
+Niluwa ko titi niya.
+
+"Opo, Kuya Fardo," sagot ko na pang-malandi. "Hindi ko alam na ganito pala kalaki tinatago mo sa short mo Kuya kapag nakikita kita."
+
+Ngumisi siya. "Putangina mo, Axel. Sana pala noon pa ako nagpachupa sa 'yo! Ang galing mo at ang init ng bibig mo! Ituloy mo na, dalian mo!"
+
+Nalibugan ako lalo nung ini-imagine na simula high school kung kailan ko nakilala si Abby ay roon ko na rin nilandi ang Kuya niya, edi sana matagal ko na nachupa itong malaking titi niya.
+
+Sobra akong nabaliw rito kaya subo lang ako nang subo nang subo nang subo pati dila nang dila na walang humpay, walang tigil at walang sawa.
+
+"Ugh, fuck! Ang galing mo!" sigaw na ungol niya saka siya naghubad ng sando niya.
+
+Kaya lalo akong nang-init nang makita ko ang abs niya na parang bato tapos six packs pati 'yung biceps niyang malaki, maugat na braso pati armpit niya na masarap at mabango tignan.
+
+Lalo ko pang ginalingan ang pagchupa.
+
+Nagulat ako nang bigla niyang kantutin ang bunganga ko at mayamaya'y naglakad siya paatras habang nakasalpak pa rin ang malaking titi niya sa bunganga ko.
+
+Naglakad tuloy ako nang nakaluhod at natigil lang nung nakaupo na siya sa sofa.
+
+Kinantot pa niya ang bunganga ko na sinasabayan ko ng pagchupa.
+
+"Gawk! Gawk! Gawk!
+
+"Tama na. Baka labasan ako at hindi ko na makantot butas mo."
+
+Tinigil ko na ang pagchupa sa titi niya nung tinanggal na niya ito sa bunganga ko.
+
+"Edi ano na'ng susunod na gagawin natin?" inosenteng tanong ko kay Kuya Fardo.
+
+"Missionary position. Gusto mo ba no'n?" tanong niyang parang naninigurado sa akin kung gusto ko ba 'yon.
+
+Hindi niya alam ay favorite position ko 'yon. Mayayakap ko kasi 'yung lalaking kumakantot sa akin tapos mahahalikan, matititigan tapos uungol ako nang malakas at parang babae habang binabayo ako.
+
+At iyon nga ang ginawa namin. Nagkantutan kami rito sa sofa tapos naka-missionary. Nakabukaka ako at nakataas ang mga paa ko.
+
+"Ugh fuck!" ungol ko nung binabayo na niya ako nang mabilis.
+
+"Masarap ba? Lakasan at bilisan ko ba?"
+
+"No need to ask, Kuya Fardo. Please, fuck me with all your heart!"
+
+"With all my heart, hmm?" deep voice niyang tanong sa akin.
+
+"And wildest, Kuya Fardo."
+
+Tumigil siya saglit para ayusin ako at ilagay niya ang dalawang binti ko sa balikat niya tapos para niya akong ni-lock kaya sakop na sakop niya 'ko. Ramdam ko rin na na-stretch ako and I love it.
+
+Nilakasan at binilisan nga niya rin ang pagkantot sa akin at sa pagkantot niya sa akin pati pagbayo ay wala akong iniisip na iba kundi siya lang.
+
+Si Kuya Fardo na kumakantot sa butas ko lang ang naiisip kong mundo ko.
+
+"Sigaw ka kung umungol, Axel. Parang babae, fuck! Baka may makarinig," sabi niya habang gigil na binabayo ako.
+
+"Walang makakarinig, Kuya Fardo. Please kantutin mo pa ako. Nababaliw ako."
+
+"Kakantutin kita araw-araw, Axel baby, fuck!"
+
+Nagkahalikan kami ni Kuya Fardo sa labi at padiin iyon nang padiin. Naiiyak nga ako sa sarap ng kantot niya at sa unting hapdi rin no'n.
+
+Napayakap pa ako sa kanya nung kanya akong hinahalikan sa aking leeg. Sinisipsip niya iyon at sarap na sarap ako.
+
+"Nababaliw na rin ako, Axel. Wala pang condom kaya sobrang sarap."
+
+"First time ko rin na may nakakantot sa aking walang condom, Kuya Fardo kaya sobrang sarap. But I'm safe so fuck me more, please, Kuya Fardo! Kantutin mo pa ako parang awa mo na!"
+
+"Nagmamakaawa ka pa? Ako nga dapat magmakaawa sa 'yo na huwag kang susuko kasi gusto pa kita kantutin magdamag."
+
+Sobrang nabaliw ako sa mga dirty talk namin ni Kuya Fardo.
+
+Lalo na nung mayamaya'y tinanggal niya ang burat niya sa butas ko kasi binuhat niya ako na para kaming bagong kasal upang kantutin ako sa harap ng oval mirror. Buhat-buhat niya ako habang kinakantot tapos kapit na kapit at yakap na yakap ako sa batok niya. Dinedede niya pa ako kaya baliw na baliw ako.
+
+"Ugh! Fuck, Kuya Fardo! Ang sarap nating tignan sa salamin. Sarap mo kumantot," kausap ko sa kanya habang umuungol at nakatingin sa salamin.
+
+"Kaya nga, baby. Labas pasok tite ko sa butas mo."
+
+"Oo nga, Kuya Fardo. You're so big, fuck!"
+
+"Malaki titi ko, Axel? You like my cock?"
+
+Magkaharap na kami ngayon ng tingin na hinihingal at nalilibugan lalo sa isa't isa.
+
+"I like and I love your fucking cock, Kuya Fardo. Gusto ko ang titi mo pati pagkantot mo kaya nababaliw ako."
+
+"I love this too, baby," hinihingal niyang sabi sa akin. "And I love to hear na gusto mo at mahal mo ang titi ko."
+
+"Nagmamahal talaga ako ng titi, Kuya Fardo. Sobrang sarap!"
+
+"Sobrang sarap mo kantutin, Axel."
+
+"Ugh fuck! Kuya Fardo, please bilisan mo pa!"
+
+Ungol lang ako nang ungol habang binabayo niya pa rin ako habang buhat niya.
+
+"You're so strong, Kuya Fardo. I love this."
+
+"You're easy to carry and to fuck, baby."
+
+Lalo akong nabaliw sa mga dirty talk at bayo niya akin bago niya ako ibaba dahil lalabasan na raw siya. Kaya nawala na rin 'yung malaking titi niya sa butas kong masikip na napaluwag na niya.
+
+Lumuhod na nga ako at humarap sa titi niya na jinajakol na niya. Grabe din 'yung abs at buong katawan niyang basang-basa. Pawis na pawis kami sa sarap ng sex namin.
+
+"Ipuputok ko na."
+
+"Putukan mo mukha ko, Kuya Fardo."
+
+"Ito na lalabas na!"
+
+Inalis ko 'yung kamay niya at tinulungan ko na siyang itaas baba ang burat niya ng dalawang kamay ko.
+
+"Ugh tangina, Axel! Lalabas na!"
+
+Lalo kong binilisan ang pagjakol sa titi niya habang nakalabas dila ko at minsa'y hinihalikan ko pa ito.
+
+Hanggang sa pumutok 'to sa mukha ko at sobrang dami nito.
+
+"Tagal ko inipon 'yan, fuck! Basang-basa mukha mo, baby."
+
+Tumingala ako sa kanya at saka ko dinilaan ang natitira niyang katas sa burat niya. Ang init nito at parang tubig na maligamgam na masarap ibabad sa mukha ko. Fuck, putangina!
+
+Ganito pala kasarap ang Kuya ng ex BFF ko!
+
+Nang matapos kami pati sa paglilinis ay nakahubad pa rin kaming dumiretso sa kwarto ko para maglambingan na.
+
+Binuksan ko ang aircon ng kwarto ko saka kami nagkumot ng makapal at nagtabi kaming dalawa ni Kuya Fardo. Napagdesisyunan namin na tabi matulog dahil ako lang naman din ang nakatira dito sa bahay ko at hindi ko kasama ang broken family ko na may kanya-kanya na ring pamilya.
+
+Naka-cuddle kaming dalawa ngayon dito sa higaan ng kwarto ko habang nagkukwentuhan.
+
+"Kahit hindi na kayo magkaibigan ni Abby, welcome pa rin ako sa buhay mo ah?"
+
+"Opo, Kuya Fardo. Secret lang natin din ito ah?"
+
+Tumingin siya sa akin at ngumiti, ang pogi niya sobra sa paningin ko bigla.
+
+Dati ko siyang crush tapos ngayon crush ko na naman siya dahil nasubo ko 'yung malaking tite niya at nakantot niya ako.
+
+"Sabi mo last week ka last na nagpakantot, 'di ba?"
+
+Tumango-tango ako. "Oo, Kuya Fardo."
+
+"Huwag ka na sa iba. Akin ka na lang, Axel. Kakantutin kita next time ulit hanggang sa susunod pang next time."
+
+Ngumisi ako nang nakakaloko tapos ngumiti. "Sige lang, Kuya Fardo. At saka ikaw na ngayon ang BFF ko, hindi na si Abby."
+
+"BBF mo ako, mas okay 'yon kaysa sa BFF."
+
+"Okay, BBF with benefits," natatawa kong sagot.
+
+Kaya naman nagpatuloy pa ang kantutan namin ni Kuya Fardo. Naka-500 times yata kami no'n.
+
+Hanggang nag-decide na kaming itigil iyon kasi niligawan niya ulit ang niligawan niya dati at naging sila kaya okay na 'yon sa akin, ayaw ko namang maging kabit at parausan kahit na sobra pa rin siya nakakalibog sa paningin ko.
+
+Ayaw ko na ulit. Okay na 'yung mga maraming nangyari sa amin ni Kuya Fardo. At kontento na ako.
+
+Nagbagong buhay na ako. Pati si Abby ay naging kaibigan at BFF ko na ulit dahil naging sinseridad din naman ang panghihingi niya ng tawad sa akin.
+
+At ayon, in good terms naman kami ng Kuya ng BFF ko kahit na may malaki kaming sikreto dati. Okay na rin ang buhay ko kahit na until now ay pinapantasya ko pa rin ang buong katawan niya pati ang 500+ times na nangyari sa aming dalawa, hehe. Char!
+
+THE END.`
+    },
 );
